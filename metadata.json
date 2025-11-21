@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp Bot Demo",
+  "description": "Un panel de control React que simula una interfaz de cliente whatsapp-web.js. Cuenta con simulación de escaneo de códigos QR, redacción de mensajes y mejora de mensajes impulsada por IA mediante Gemini.",
+  "requestFramePermissions": []
+}
